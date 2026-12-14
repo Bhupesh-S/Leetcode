@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bhupesh-S/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/Bhupesh-S/Leetcode/tree/master/0049-group-anagrams) |
+| [0065-valid-number](https://github.com/Bhupesh-S/Leetcode/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/Bhupesh-S/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Bhupesh-S/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Bhupesh-S/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
