@@ -5,6 +5,9 @@ class Solution {
             res.append(w);
             if(s.equals(res.toString()))
                 return true;
+            if (res.length() > s.length()) {
+                return false;
+            }
         }
         return false;
     }
